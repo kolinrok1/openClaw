@@ -1,0 +1,18 @@
+{
+  "id": "example-001",
+  "title": "Создать endpoint для приветствия",
+  "description": "Сгенерируй простую Express.js службу, которая отвечает 'Hello from Claude' на GET /hello.",
+  "language": "javascript",
+  "files": [],
+  "tests": {
+    "type": "http",
+    "request": {
+      "method": "GET",
+      "path": "/hello"
+    },
+    "expectedStatus": 200,
+    "expectedBodyContains": "Hello from Claude"
+  },
+  "timeoutSeconds": 120,
+  "retry": 1
+}
